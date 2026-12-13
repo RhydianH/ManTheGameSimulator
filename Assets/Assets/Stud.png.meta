@@ -1,0 +1,1025 @@
+fileFormatVersion: 2
+guid: 36f1acceffe8cc54ba27d3e205f5f13c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2052015895327230999
+    second: Stud_0
+  - first:
+      213: -4008856164321131472
+    second: Stud_1
+  - first:
+      213: -9107611684750959411
+    second: Stud_2
+  - first:
+      213: 8353568448170603710
+    second: Stud_3
+  - first:
+      213: -1511385794171964468
+    second: Stud_4
+  - first:
+      213: -3384940209060674320
+    second: Stud_5
+  - first:
+      213: 452151286155132148
+    second: Stud_6
+  - first:
+      213: -932468221128009597
+    second: Stud_7
+  - first:
+      213: 7729923090251660744
+    second: Stud_8
+  - first:
+      213: 3500584585821877565
+    second: Stud_9
+  - first:
+      213: -1734659889375430518
+    second: Stud_10
+  - first:
+      213: -4178857673189810305
+    second: Stud_11
+  - first:
+      213: -8976251402009409581
+    second: Stud_12
+  - first:
+      213: 510889645131961221
+    second: Stud_13
+  - first:
+      213: -6950897234108879897
+    second: Stud_14
+  - first:
+      213: -8136221695456899668
+    second: Stud_15
+  - first:
+      213: 5475053838673142516
+    second: Stud_16
+  - first:
+      213: -8096010386858375288
+    second: Stud_17
+  - first:
+      213: -6540059963617498901
+    second: Stud_18
+  - first:
+      213: 7754694799027983179
+    second: Stud_19
+  - first:
+      213: -5578781806470114315
+    second: Stud_20
+  - first:
+      213: -6118915615543148898
+    second: Stud_21
+  - first:
+      213: -3859644114314565782
+    second: Stud_22
+  - first:
+      213: 4040645746888779096
+    second: Stud_23
+  - first:
+      213: 155157138629897532
+    second: Stud_24
+  - first:
+      213: -7745897157093960719
+    second: Stud_25
+  - first:
+      213: 6996720150796130223
+    second: Stud_26
+  - first:
+      213: -2325064674274730003
+    second: Stud_27
+  - first:
+      213: -4377245787668627606
+    second: Stud_28
+  - first:
+      213: 8646421877230960568
+    second: Stud_29
+  - first:
+      213: 1448927568555777419
+    second: Stud_30
+  - first:
+      213: 2924890310445698706
+    second: Stud_31
+  - first:
+      213: -3642161682479139509
+    second: Stud_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stud_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 764
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c4f62b5993a7c10800000000000000
+      internalID: 2052015895327230999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 764
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0340102fe8ead58c0800000000000000
+      internalID: -4008856164321131472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_2
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 764
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccd83a4d634b9180800000000000000
+      internalID: -9107611684750959411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_3
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 764
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4be189e36dde370800000000000000
+      internalID: 8353568448170603710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_4
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 764
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3fecbb0aa760be0800000000000000
+      internalID: -1511385794171964468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_5
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 764
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4800560d64601d0800000000000000
+      internalID: -3384940209060674320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_6
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 764
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc330cf23d564600800000000000000
+      internalID: 452151286155132148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 573
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3881353e7153f03f0800000000000000
+      internalID: -932468221128009597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_8
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 573
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd3a8f7814364b60800000000000000
+      internalID: 7729923090251660744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_9
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 573
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35fe184223949030800000000000000
+      internalID: 3500584585821877565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_10
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 573
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88b8af65004de7e0800000000000000
+      internalID: -1734659889375430518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_11
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 573
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f1b963617b106c0800000000000000
+      internalID: -4178857673189810305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_12
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 573
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d780a878e2fd6380800000000000000
+      internalID: -8976251402009409581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_13
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 573
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5831489ec6b071700800000000000000
+      internalID: 510889645131961221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 382
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebe1b20bc3798f90800000000000000
+      internalID: -6950897234108879897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 382
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad077cb975561f80800000000000000
+      internalID: -8136221695456899668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_16
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 382
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2604c457c4bfb40800000000000000
+      internalID: 5475053838673142516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_17
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 382
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8870f69927135af80800000000000000
+      internalID: -8096010386858375288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_18
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 382
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be823d22d1a0d35a0800000000000000
+      internalID: -6540059963617498901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_19
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 382
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43d1a565d53e9b60800000000000000
+      internalID: 7754694799027983179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_20
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 382
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3dfe1318f2492b0800000000000000
+      internalID: -5578781806470114315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9eb5f4caae351ba0800000000000000
+      internalID: -6118915615543148898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_22
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 191
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a676ad6902acf6ac0800000000000000
+      internalID: -3859644114314565782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_23
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 191
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855af7606e1431830800000000000000
+      internalID: 4040645746888779096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_24
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 191
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9651b08fa5651394994c7e4667140afe
+      internalID: 1655291108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_25
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 191
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbb6828acca0a69448a7f1a43c0995ee
+      internalID: 672828471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_26
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 191
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc05f44a2605334492ee644692a7864
+      internalID: 290174008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_27
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 191
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e563611e78ff1e479d2af6cf3c8a779
+      internalID: 68620642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33666fe1742f85c479f80d44e2a10414
+      internalID: 1777064821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_29
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cedaa95abd6ce546b90517a0f938637
+      internalID: -1327224100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_30
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 0
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7391cc36f2ea23647b9cc8f161c470cf
+      internalID: -1998014767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_31
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 0
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a03b8d706aaeeb4c921375383b05e70
+      internalID: -479871008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_32
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 0
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d19158a7f69cbc243901fb2145f43559
+      internalID: 61729661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_33
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 0
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04acf5fe1cfc8da44aa620f89dfc1780
+      internalID: 950176204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Stud_34
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 0
+        width: 191
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a4086a20b6a41f4280e4cb3017b1ebb
+      internalID: -1583874843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3ec2eea061e4bc24abcac833ad6906a0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":7.0,"y":5.0},"gridSpriteSize":{"x":191.0,"y":191.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Stud_0: 2052015895327230999
+      Stud_1: -4008856164321131472
+      Stud_10: -1734659889375430518
+      Stud_11: -4178857673189810305
+      Stud_12: -8976251402009409581
+      Stud_13: 510889645131961221
+      Stud_14: -6950897234108879897
+      Stud_15: -8136221695456899668
+      Stud_16: 5475053838673142516
+      Stud_17: -8096010386858375288
+      Stud_18: -6540059963617498901
+      Stud_19: 7754694799027983179
+      Stud_2: -9107611684750959411
+      Stud_20: -5578781806470114315
+      Stud_21: -6118915615543148898
+      Stud_22: -3859644114314565782
+      Stud_23: 4040645746888779096
+      Stud_24: 1655291108
+      Stud_25: 672828471
+      Stud_26: 290174008
+      Stud_27: 68620642
+      Stud_28: 1777064821
+      Stud_29: -1327224100
+      Stud_3: 8353568448170603710
+      Stud_30: -1998014767
+      Stud_31: -479871008
+      Stud_32: 61729661
+      Stud_33: 950176204
+      Stud_34: -1583874843
+      Stud_4: -1511385794171964468
+      Stud_5: -3384940209060674320
+      Stud_6: 452151286155132148
+      Stud_7: -932468221128009597
+      Stud_8: 7729923090251660744
+      Stud_9: 3500584585821877565
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
